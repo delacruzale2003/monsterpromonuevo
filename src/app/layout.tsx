@@ -13,13 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Fanta x Xbox",
-  description: "¡Participa en la promoción de Fanta x Xbox y gana increíbles premios!",
+  title: "Monster x OXXO - Promoción",
+  description: "¡Participa en la promoción de Monster x OXXO y gana increíbles premios!",
   // AGREGAMOS EL ICONO AQUÍ
   icons: {
-    icon: "/fantaicon.svg",
+    icon: "/monstericon.png",
     // Opcional: puedes agregar el apple-touch-icon si lo deseas
-    apple: "/fantaicon.svg",
+    apple: "/monstericon.png",
   },
 };
 
